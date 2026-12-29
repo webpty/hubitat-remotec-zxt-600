@@ -1,0 +1,14 @@
+{
+  "author": "David",
+  "gitHubUrl": "https://github.com/webpty",
+  "packages": [
+    {
+      "id": "b77581ab-4507-40dd-8cc3-e96902b4b774",
+      "name": "Remotec ZXT-600 AC Switch",
+      "category": "Control",
+      "location": "https://raw.githubusercontent.com/webpty/hubitat-remotec-zxt-600/main/packageManifest.json",
+      "description": "Turns a Remotec ZXT-600 into a plain on/off switch for an air conditioner, with codes learned from its own remote.",
+      "tags": ["Climate Control", "IR & RF", "ZWave"]
+    }
+  ]
+}

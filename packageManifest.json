@@ -1,0 +1,19 @@
+{
+  "packageName": "Remotec ZXT-600 AC Switch",
+  "author": "David",
+  "version": "1.0.1",
+  "minimumHEVersion": "2.5.3",
+  "dateReleased": "2026-12-29",
+  "releaseNotes": "1.0.1: instructions with pictures and a licence. On, Off and learning work exactly as in 1.0.0.",
+  "documentationLink": "https://github.com/webpty/hubitat-remotec-zxt-600#readme",
+  "licenseFile": "https://raw.githubusercontent.com/webpty/hubitat-remotec-zxt-600/main/LICENSE",
+  "drivers": [
+    {
+      "id": "60fc8910-561e-43b9-9323-46ba50985385",
+      "name": "Remotec ZXT-600 AC Switch",
+      "namespace": "webpty",
+      "location": "https://raw.githubusercontent.com/webpty/hubitat-remotec-zxt-600/main/remotec-zxt-600-ac-switch.groovy",
+      "required": true
+    }
+  ]
+}
